@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Үндсэн веб — мэдээллийн технологи, судалгаа, хөгжүүлэлтийн танилцуулга.">
+  <title>Үндсэн веб — Технологи ба судалгаа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Үндсэн агуулга руу очих</a>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Үндсэн веб — нүүр">
+      <span class="brand-mark" aria-hidden="true">Ү</span>
+      <span>Үндсэн веб</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Цэс нээх">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Үндсэн цэс">
+      <a href="#focus" data-i18n="navFocus">Чиглэл</a>
+      <a href="#projects" data-i18n="navProjects">Төслүүд</a>
+      <a href="#team" data-i18n="navTeam">Баг</a>
+      <a href="#insights" data-i18n="navInsights">Нийтлэл</a>
+      <div class="language-switch" role="group" aria-label="Хэл сонгох">
+        <button type="button" data-language="mn" aria-pressed="true">MN</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="nav-cta" href="#contact" data-i18n="navContact">Холбогдох</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="assets/tarantula-nebula.png" alt="Webb дурангаар авсан Tarantula Nebula сансар огторгуйн зураг" width="2000" height="1157">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-signal" aria-hidden="true">
+        <span class="signal-dot"></span>
+        <span data-i18n="systemActive">СИСТЕМ ИДЭВХТЭЙ</span>
+        <span>47.9188° N&nbsp;&nbsp;106.9176° E</span>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow" data-i18n="heroEyebrow">Мэдээллийн технологи · Судалгаа · Хөгжүүлэлт</p>
+        <h1 id="hero-title">Үндсэн веб</h1>
+        <p class="hero-lead" data-i18n="heroLead">Өгөгдөлд тулгуурласан судалгааг бодит хэрэглээтэй технологийн шийдэл болгоно.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects" data-i18n="viewProjects">Төслүүд үзэх <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#focus" data-i18n="ourFocus">Бидний чиглэл <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-rail" aria-hidden="true">
+        <span data-i18n="railResearch"><b>01</b> Судалгаа</span>
+        <span data-i18n="railData"><b>02</b> Өгөгдөл</span>
+        <span data-i18n="railEngineering"><b>03</b> Инженерчлэл</span>
+        <span class="rail-progress"><i></i></span>
+      </div>
+    </section>
+
+    <section class="intro section-shell reveal" id="focus">
+      <div class="section-label" data-i18n="focusLabel"><span>01</span> Бидний чиглэл</div>
+      <div class="intro-copy">
+        <h2 data-i18n="focusHeading">Асуудлыг тодорхойлно.<br>Өгөгдлөөр шалгана.<br><em>Технологиор шийднэ.</em></h2>
+        <p data-i18n="focusSummary">Бид судалгааны арга зүй, программ хангамж, өгөгдлийн шинжилгээг нэгтгэн байгууллага болон нийгэмд хэмжигдэхүйц үр дүн бий болгоход төвлөрдөг.</p>
+      </div>
+    </section>
+
+    <section class="focus-grid section-shell" aria-label="Судалгааны чиглэлүүд">
+      <article class="focus-card reveal">
+        <div class="card-number">01</div>
+        <div class="focus-visual visual-data" aria-hidden="true">
+          <span style="--h: 34%"></span><span style="--h: 58%"></span><span style="--h: 45%"></span><span style="--h: 82%"></span><span style="--h: 68%"></span><span style="--h: 94%"></span>
+        </div>
+        <h3 data-i18n="focusDataTitle">Өгөгдөл ба хиймэл оюун</h3>
+        <p data-i18n="focusDataText">Өгөгдлийн загварчлал, машин сургалт, шийдвэр дэмжих систем.</p>
+        <a href="#contact" aria-label="Өгөгдөл ба хиймэл оюуны талаар холбогдох" data-i18n="learnMore">Дэлгэрэнгүй <span>↗</span></a>
+      </article>
+      <article class="focus-card reveal">
+        <div class="card-number">02</div>
+        <div class="focus-visual visual-network" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <h3 data-i18n="focusInfraTitle">Дижитал дэд бүтэц</h3>
+        <p data-i18n="focusInfraText">Найдвартай архитектур, үүлэн систем, мэдээллийн аюулгүй байдал.</p>
+        <a href="#contact" aria-label="Дижитал дэд бүтцийн талаар холбогдох" data-i18n="learnMore">Дэлгэрэнгүй <span>↗</span></a>
+      </article>
+      <article class="focus-card reveal">
+        <div class="card-number">03</div>
+        <div class="focus-visual visual-signal" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <h3 data-i18n="focusHumanTitle">Хүн төвтэй технологи</h3>
+        <p data-i18n="focusHumanText">Хэрэглэгчийн судалгаа, хүртээмж, дижитал үйлчилгээний дизайн.</p>
+        <a href="#contact" aria-label="Хүн төвтэй технологийн талаар холбогдох" data-i18n="learnMore">Дэлгэрэнгүй <span>↗</span></a>
+      </article>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div class="section-label light" data-i18n="projectsLabel"><span>02</span> Онцлох төслүүд</div>
+          <h2 data-i18n="projectsHeading">Судалгаанаас<br><em>бодит үр дүн рүү.</em></h2>
+        </div>
+        <div class="project-list">
+          <button class="project-row reveal" type="button" data-project="open-data">
+            <span class="project-year">2026</span>
+            <div><p class="project-type">Өгөгдлийн платформ</p><h3>Нээлттэй мэдээллийн нэгдсэн сан</h3></div>
+            <p>Олон эх үүсвэрийн өгөгдлийг нэгтгэн шинжилгээ, бодлого боловсруулахад ашиглах дэд бүтэц.</p>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="project-row reveal" type="button" data-project="mongolian-ai">
+            <span class="project-year">2025</span>
+            <div><p class="project-type">Хиймэл оюун</p><h3>Монгол хэлний ухаалаг туслах</h3></div>
+            <p>Байгууллагын мэдлэгийг хайж, асуултад эх сурвалжтай хариулах хэлний технологийн туршилт.</p>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button class="project-row reveal" type="button" data-project="cyber-risk">
+            <span class="project-year">2025</span>
+            <div><p class="project-type">Кибер аюулгүй байдал</p><h3>Эрсдэлийн үнэлгээний систем</h3></div>
+            <p>Дижитал үйлчилгээний эмзэг байдлыг илрүүлж, эрсдэлийг эрэмбэлэх хяналтын шийдэл.</p>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="method section-shell" id="method">
+      <div class="method-copy reveal">
+        <div class="section-label" data-i18n="methodLabel"><span>03</span> Аргачлал</div>
+        <h2 data-i18n="methodHeading">Нээлттэй, нотолгоонд суурилсан ажил.</h2>
+        <p data-i18n="methodSummary">Төслийн алхам бүрт оролцогч талуудтай хамтран ажиллаж, таамаглалыг эрт шалгаж, үр дүнг хэмждэг.</p>
+        <a class="button button-dark" href="#contact" data-i18n="workTogether">Хамтран ажиллах <span>→</span></a>
+      </div>
+      <ol class="method-steps reveal">
+        <li><span>01</span><div><h3 data-i18n="step1Title">Асуудлыг ойлгох</h3><p data-i18n="step1Text">Хэрэгцээ, орчин, амжилтын шалгуурыг тодорхойлно.</p></div></li>
+        <li><span>02</span><div><h3 data-i18n="step2Title">Судалж батлах</h3><p data-i18n="step2Text">Өгөгдөл цуглуулж, туршилтаар таамаглалыг шалгана.</p></div></li>
+        <li><span>03</span><div><h3 data-i18n="step3Title">Бүтээж турших</h3><p data-i18n="step3Text">Ажилладаг хувилбар бүтээж, хэрэглээнд үнэлнэ.</p></div></li>
+        <li><span>04</span><div><h3 data-i18n="step4Title">Нэвтрүүлж хэмжих</h3><p data-i18n="step4Text">Шийдлийг тогтвортой нэвтрүүлж, нөлөөг хэмжинэ.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="team section-shell" id="team">
+      <div class="section-heading reveal">
+        <div class="section-label" data-i18n="teamLabel"><span>04</span> Манай баг</div>
+        <div>
+          <h2 data-i18n="teamHeading">Олон ур чадвар,<br><em>нэг зорилго.</em></h2>
+          <p class="section-summary" data-i18n="teamSummary">Судлаач, инженер, дизайнерууд асуудлыг өөр өөр өнцгөөс харж, нэг баг болон шийдэл бүтээнэ.</p>
+        </div>
+      </div>
+      <div class="team-grid">
+        <article class="team-member reveal">
+          <div class="member-portrait portrait-cyan" aria-hidden="true"><span>БЭ</span><i></i></div>
+          <p class="member-role">Судалгааны ахлах</p><h3>Б. Энхжин</h3>
+          <p>Өгөгдлийн шинжилгээ, бодлогын судалгаа</p>
+        </article>
+        <article class="team-member reveal">
+          <div class="member-portrait portrait-dark" aria-hidden="true"><span>ГТ</span><i></i></div>
+          <p class="member-role">Технологийн ахлах</p><h3>Г. Тэмүүлэн</h3>
+          <p>Системийн архитектур, үүлэн дэд бүтэц</p>
+        </article>
+        <article class="team-member reveal">
+          <div class="member-portrait portrait-red" aria-hidden="true"><span>НС</span><i></i></div>
+          <p class="member-role">UX судлаач</p><h3>Н. Саруул</h3>
+          <p>Хэрэглэгчийн судалгаа, үйлчилгээний дизайн</p>
+        </article>
+        <article class="team-member reveal">
+          <div class="member-portrait portrait-lime" aria-hidden="true"><span>ДМ</span><i></i></div>
+          <p class="member-role">AI инженер</p><h3>Д. Мөнх-Оргил</h3>
+          <p>Машин сургалт, Монгол хэлний технологи</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Үр дүнгийн тоо">
+      <div class="section-shell stats-grid">
+        <div><strong data-count="18">0</strong><span data-i18n="statProjects">хэрэгжүүлсэн төсөл</span></div>
+        <div><strong data-count="7">0</strong><span data-i18n="statFields">судалгааны чиглэл</span></div>
+        <div><strong data-count="12">0</strong><span data-i18n="statPartners">хамтрагч байгууллага</span></div>
+        <div><strong data-count="5">0</strong><span data-i18n="statOpen">нээлттэй шийдэл</span></div>
+      </div>
+    </section>
+
+    <section class="insights section-shell" id="insights">
+      <div class="section-heading reveal">
+        <div class="section-label" data-i18n="insightsLabel"><span>05</span> Судалгаа ба нийтлэл</div>
+        <div><h2 data-i18n="insightsHeading">Мэдлэгийн <em>нээлттэй сан.</em></h2><p class="section-summary" data-i18n="insightsSummary">Тайлан, өгүүлэл, практик зөвлөмжүүдийг сэдвээр нь шүүн үзээрэй.</p></div>
+      </div>
+      <div class="publication-toolbar reveal" role="group" aria-label="Нийтлэлийг төрлөөр шүүх">
+        <button class="filter-button active" type="button" data-filter="all" aria-pressed="true"><span data-i18n="filterAll">Бүгд</span> <b class="filter-count">6</b></button>
+        <button class="filter-button" type="button" data-filter="research" aria-pressed="false"><span data-i18n="filterResearch">Судалгаа</span> <b class="filter-count">2</b></button>
+        <button class="filter-button" type="button" data-filter="article" aria-pressed="false"><span data-i18n="filterArticle">Өгүүлэл</span> <b class="filter-count">2</b></button>
+        <button class="filter-button" type="button" data-filter="guide" aria-pressed="false"><span data-i18n="filterGuide">Зөвлөмж</span> <b class="filter-count">2</b></button>
+      </div>
+      <div class="publication-grid">
+        <article class="publication-card featured reveal" data-category="research">
+          <div class="publication-art art-ai" aria-hidden="true"><span>AI</span><i></i><i></i></div>
+          <p class="meta">Судалгаа · 2026</p><h3>Монгол хэлний хиймэл оюунд чанартай өгөгдөл яагаад чухал вэ?</h3>
+          <button class="publication-open" type="button" data-publication="Монгол хэлний AI өгөгдлийн судалгаа">Хураангуй үзэх <span>→</span></button>
+        </article>
+        <article class="publication-card reveal" data-category="article">
+          <div class="publication-art art-data" aria-hidden="true"><span>DATA</span><i></i></div>
+          <p class="meta">Өгүүлэл · 2026</p><h3>Нээлттэй өгөгдөл байгууллагын шийдвэрийг хэрхэн сайжруулдаг вэ?</h3>
+          <button class="publication-open" type="button" data-publication="Нээлттэй өгөгдөл ба шийдвэр">Хураангуй үзэх <span>→</span></button>
+        </article>
+        <article class="publication-card reveal" data-category="guide">
+          <div class="publication-art art-security" aria-hidden="true"><span>04</span><i></i></div>
+          <p class="meta">Зөвлөмж · 2025</p><h3>Дижитал үйлчилгээний эрсдэлийг эрт илрүүлэх дөрвөн зарчим</h3>
+          <button class="publication-open" type="button" data-publication="Эрсдэлийг эрт илрүүлэх нь">Хураангуй үзэх <span>→</span></button>
+        </article>
+        <article class="publication-card reveal" data-category="research">
+          <div class="publication-art art-network" aria-hidden="true"><span>NET</span><i></i></div>
+          <p class="meta">Судалгаа · 2025</p><h3>Орон нутгийн дижитал хүртээмжийн суурь судалгаа</h3>
+          <button class="publication-open" type="button" data-publication="Дижитал хүртээмжийн судалгаа">Хураангуй үзэх <span>→</span></button>
+        </article>
+        <article class="publication-card reveal" data-category="article">
+          <div class="publication-art art-human" aria-hidden="true"><span>UX</span><i></i></div>
+          <p class="meta">Өгүүлэл · 2025</p><h3>Судалгааг бүтээгдэхүүний өдөр тутмын ажилд оруулах нь</h3>
+          <button class="publication-open" type="button" data-publication="Бүтээгдэхүүн дэх судалгаа">Хураангуй үзэх <span>→</span></button>
+        </article>
+        <article class="publication-card reveal" data-category="guide">
+          <div class="publication-art art-cloud" aria-hidden="true"><span>CLD</span><i></i></div>
+          <p class="meta">Зөвлөмж · 2024</p><h3>Үүлэн системд шилжих байгууллагын практик замын зураг</h3>
+          <button class="publication-open" type="button" data-publication="Үүлэн системийн замын зураг">Хураангуй үзэх <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-shell contact-grid">
+        <div class="reveal">
+          <div class="section-label light" data-i18n="contactLabel"><span>06</span> Холбоо барих</div>
+          <h2 data-i18n="contactHeading">Сайн асуултаас<br><em>хамтын ажил эхэлдэг.</em></h2>
+          <p data-i18n="contactSummary">Судалгаа, технологийн төсөл эсвэл хамтын ажиллагааны санаагаа бидэнтэй хуваалцаарай.</p>
+          <a href="mailto:hello@undsen.mn">hello@undsen.mn</a>
+        </div>
+        <form class="contact-form reveal" id="contact-form">
+          <label><span data-i18n="formName">Таны нэр</span><input type="text" name="name" autocomplete="name" required></label>
+          <label><span data-i18n="formEmail">И-мэйл</span><input type="email" name="email" autocomplete="email" required></label>
+          <label class="full"><span data-i18n="formTopic">Сэдэв</span><select name="topic"><option data-i18n="topicResearch">Судалгааны хамтын ажиллагаа</option><option data-i18n="topicTechnology">Технологийн төсөл</option><option data-i18n="topicConsulting">Зөвлөх үйлчилгээ</option><option data-i18n="topicOther">Бусад</option></select></label>
+          <label class="full"><span data-i18n="formMessage">Товч мэдээлэл</span><textarea name="message" rows="4" required></textarea></label>
+          <button class="button button-primary full" type="submit" data-i18n="formSubmit">Зурвас илгээх <span>→</span></button>
+          <p class="form-status full" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">Ү</span><span>Үндсэн веб</span></div>
+    <p data-i18n="imageCredit">Нүүрний зураг: <a href="https://wikimediafoundation.org/news/2018/01/09/technology-department-highlights/" target="_blank" rel="noreferrer">Wikimedia Foundation</a>, CC BY-SA</p>
+    <p>© <span id="year"></span> Үндсэн веб</p>
+  </footer>
+
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Хаах">×</button>
+    <p class="dialog-type" id="dialog-type"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-lead" id="dialog-lead"></p>
+    <div class="dialog-metrics" id="dialog-metrics"></div>
+    <div class="dialog-body" id="dialog-body"></div>
+    <a class="button button-dark" href="#contact" id="dialog-contact">Хамтран ажиллах <span>→</span></a>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+media_folder: assets/uploads
+public_folder: /assets/uploads
+
+collections:
+  - label: Вебийн агуулга
+    name: site_content
+    format: json
+    files:
+      - label: Үндсэн мэдээлэл
+        name: main_content
+        file: content/site.json
+        fields: &site_fields
+          - label: Төслүүд
+            name: projects
+            widget: list
+            summary: "{{fields.title}} — {{fields.year}}"
+            fields:
+              - { label: Код, name: slug, widget: string, hint: "Латин жижиг үсэг ба зураас ашиглана." }
+              - { label: Ангилал, name: type, widget: string }
+              - { label: Он, name: year, widget: string }
+              - { label: Нэр, name: title, widget: string }
+              - { label: Жагсаалтын тайлбар, name: summary, widget: text }
+              - { label: Дэлгэрэнгүй оршил, name: lead, widget: text }
+              - label: Үзүүлэлтүүд
+                name: metrics
+                widget: list
+                min: 1
+                max: 3
+                fields:
+                  - { label: Утга, name: value, widget: string }
+                  - { label: Тайлбар, name: label, widget: string }
+              - { label: Сорилт, name: challenge, widget: text }
+              - { label: Үр дүн, name: result, widget: text }
+
+          - label: Багийн гишүүд
+            name: team
+            widget: list
+            summary: "{{fields.name}} — {{fields.role}}"
+            fields:
+              - { label: Нэрийн товчлол, name: initials, widget: string }
+              - { label: Нэр, name: name, widget: string }
+              - { label: Албан тушаал, name: role, widget: string }
+              - { label: Чиглэл, name: bio, widget: text }
+              - label: Өнгө
+                name: color
+                widget: select
+                options:
+                  - { label: Цэнхэр, value: cyan }
+                  - { label: Хар, value: dark }
+                  - { label: Улаан, value: red }
+                  - { label: Ногоон, value: lime }
+
+          - label: Судалгаа ба нийтлэл
+            name: publications
+            widget: list
+            summary: "{{fields.title}} — {{fields.year}}"
+            fields:
+              - { label: Код, name: slug, widget: string, hint: "Латин жижиг үсэг ба зураас ашиглана." }
+              - { label: Гарчиг, name: title, widget: string }
+              - label: Төрөл
+                name: category
+                widget: select
+                options:
+                  - { label: Судалгаа, value: research }
+                  - { label: Өгүүлэл, value: article }
+                  - { label: Зөвлөмж, value: guide }
+              - { label: Он, name: year, widget: string }
+              - label: Дүрслэл
+                name: art
+                widget: select
+                options:
+                  - { label: AI, value: ai }
+                  - { label: Өгөгдөл, value: data }
+                  - { label: Аюулгүй байдал, value: security }
+                  - { label: Сүлжээ, value: network }
+                  - { label: Хэрэглэгч, value: human }
+                  - { label: Үүлэн систем, value: cloud }
+              - { label: Товч тэмдэг, name: mark, widget: string, hint: "Зураг дээрх 2–4 тэмдэгт." }
+              - { label: Хураангуй, name: summary, widget: text }
+              - { label: PDF файл, name: file, widget: file, required: false }
+
+      - label: Англи мэдээлэл
+        name: english_content
+        file: content/site-en.json
+        fields: *site_fields

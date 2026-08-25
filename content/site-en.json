@@ -1,0 +1,63 @@
+{
+  "projects": [
+    {
+      "slug": "open-data",
+      "type": "Data platform",
+      "year": "2026",
+      "title": "Integrated Open Data Repository",
+      "summary": "Infrastructure that unifies data from multiple sources for analysis and evidence-based policy development.",
+      "lead": "A platform that brings distributed datasets into one standardized environment for search and analysis.",
+      "metrics": [
+        { "value": "12", "label": "data sources" },
+        { "value": "1.8M", "label": "data records" },
+        { "value": "40%", "label": "reporting time saved" }
+      ],
+      "challenge": "Data was stored across multiple systems in inconsistent formats, leaving researchers to spend most of their time on manual consolidation.",
+      "result": "We piloted a scalable infrastructure with a unified catalog, automated updates, and interactive dashboards."
+    },
+    {
+      "slug": "mongolian-ai",
+      "type": "Artificial intelligence",
+      "year": "2025",
+      "title": "Mongolian-language AI Assistant",
+      "summary": "A language technology pilot that searches institutional knowledge and answers questions with cited sources.",
+      "lead": "A Mongolian-language assistant that retrieves answers from verified organizational knowledge and cites every source.",
+      "metrics": [
+        { "value": "86%", "label": "answer accuracy" },
+        { "value": "24/7", "label": "knowledge access" },
+        { "value": "3 sec", "label": "average response" }
+      ],
+      "challenge": "Employees lost time searching across multiple channels for accurate information in internal policies, reports, and guides.",
+      "result": "We built and tested a pilot assistant with source-grounded retrieval, permission controls, and a quality review workflow."
+    },
+    {
+      "slug": "cyber-risk",
+      "type": "Cybersecurity",
+      "year": "2025",
+      "title": "Risk Assessment System",
+      "summary": "A monitoring solution that identifies digital service vulnerabilities and prioritizes risk mitigation.",
+      "lead": "A system that assesses digital assets, vulnerabilities, and impact in one place to prioritize action.",
+      "metrics": [
+        { "value": "140+", "label": "control criteria" },
+        { "value": "62%", "label": "assessment time saved" },
+        { "value": "4", "label": "risk levels" }
+      ],
+      "challenge": "Manual assessments were slow and their outcomes were difficult to compare consistently across teams.",
+      "result": "We aligned a dashboard with organizational workflows, combining a unified method, automated scoring, and actionable guidance."
+    }
+  ],
+  "team": [
+    { "initials": "BE", "name": "B. Enkhjin", "role": "Research Lead", "bio": "Data analysis and policy research", "color": "cyan" },
+    { "initials": "GT", "name": "G. Temuulen", "role": "Technology Lead", "bio": "Systems architecture and cloud infrastructure", "color": "dark" },
+    { "initials": "NS", "name": "N. Saruul", "role": "UX Researcher", "bio": "User research and service design", "color": "red" },
+    { "initials": "DM", "name": "D. Munkh-Orgil", "role": "AI Engineer", "bio": "Machine learning and Mongolian language technology", "color": "lime" }
+  ],
+  "publications": [
+    { "slug": "mongolian-ai-data", "title": "Why Quality Data Matters for Mongolian-language AI", "category": "research", "year": "2026", "art": "ai", "mark": "AI", "summary": "An experimental study of how coverage, annotation quality, and source balance affect the performance of Mongolian-language models.", "file": "" },
+    { "slug": "open-data-decisions", "title": "How Open Data Improves Organizational Decisions", "category": "article", "year": "2026", "art": "data", "mark": "DATA", "summary": "An examination of how standards, ownership, and update practices make organizational decisions faster and more transparent.", "file": "" },
+    { "slug": "early-risk", "title": "Four Principles for Identifying Digital Service Risk Early", "category": "guide", "year": "2025", "art": "security", "mark": "04", "summary": "Four practical principles and a checklist for introducing security criteria at the start of digital service design.", "file": "" },
+    { "slug": "digital-access", "title": "Baseline Study of Rural Digital Access", "category": "research", "year": "2025", "art": "network", "mark": "NET", "summary": "Key findings from a baseline study measuring differences in devices, connectivity, and digital skills among rural users.", "file": "" },
+    { "slug": "research-in-product", "title": "Embedding Research in Everyday Product Work", "category": "article", "year": "2025", "art": "human", "mark": "UX", "summary": "A practical approach to making user research part of weekly product decisions rather than a separate phase.", "file": "" },
+    { "slug": "cloud-roadmap", "title": "A Practical Organizational Roadmap for Cloud Migration", "category": "guide", "year": "2024", "art": "cloud", "mark": "CLD", "summary": "A phased guide covering current-state assessment, migration, security, and cloud cost governance.", "file": "" }
+  ]
+}
